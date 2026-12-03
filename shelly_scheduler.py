@@ -317,7 +317,7 @@ def run_task(mode):
         #logger.info('Shelly schedules for day:\n')
         #logger.info(report)
 
-        1/0 #for test, generating error and traceback:)
+        #1/0 #for test, generating error and traceback:)
 
         if g.USE_EMAIL:
             send_mail(mail_report)
