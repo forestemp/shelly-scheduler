@@ -1,0 +1,21 @@
+# Salaisuudet ja paikalliset asetukset (EHDOTTOMASTI POIS)
+.env
+
+# Pythonin välimuisti ja virtuaaliympäristö
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# PyCharmin omat asetukset
+.idea/
+
+# Lokitiedostot ja tallennettu hintahistoria
+*.log
+logs/
+price_history/
+
+# PyInstaller / .exe-käännöksen kansiot (jos olet kääntänyt .exe:n)
+build/
+dist/
+*.spec
