@@ -33,7 +33,7 @@ shelly_scheduling/
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/forestemp/shelly-scheduler.git
    cd shelly-scheduler
    ```
 
