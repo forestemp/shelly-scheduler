@@ -275,8 +275,8 @@ def run_task(mode):
     print('Current ISO:', time_now)
 
     try:
-        #if not g.DEBUG_MODE:
-        remaining = fetch_remaining_today_and_clear()
+        if not g.DEBUG_MODE:
+            remaining = fetch_remaining_today_and_clear()
             #cleanup_old_schedules()
             #delete_schedules() # remove old schedules
 
@@ -300,7 +300,8 @@ def run_task(mode):
         on_list, off_list = set_power_on_off_times(time_periods2add, g.CHEAPEST_PERIODS)
 
         # 1. Add today's remaining events into raw on_list and off_list
-        on_list, off_list = add_remaining_to_raw_lists(remaining, on_list, off_list)
+        if not g.DEBUG_MODE:
+            on_list, off_list = add_remaining_to_raw_lists(remaining, on_list, off_list)
 
         #optimize lists: merge periods which are after each other
         opt_on_list, opt_off_list = merge_sequential_periods(on_list, off_list)
@@ -379,6 +380,7 @@ def run_scheduler():
         else:
             # It's before 14:15 of the target date, wait for a short period
             time.sleep(10)
+
 def start_logger():
     # Tyhjennetään oletusasetukset, jotta voimme määrittää ne tarkasti
     logger.remove()
