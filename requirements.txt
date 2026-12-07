@@ -2,3 +2,4 @@ requests
 loguru
 pydantic-settings
 keyring
+yagmail
